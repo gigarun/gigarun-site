@@ -1,0 +1,83 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+import ArticleCtaActions from '../../../components/ArticleCtaActions.astro';
+---
+<Layout title="Conseil infogérance PME : bien cadrer avant de signer" description="Avant de signer, cadrez périmètre, niveaux de service, durée et sortie de contrat. Nos conseils d'infogérance pour PME, concrets et sans jargon.">
+<article class="bg-[#07001C] pt-32 pb-20"><div class="max-w-3xl mx-auto px-6">
+  <div class="mb-8">
+    <div class="flex items-center gap-3 mb-4">
+      <span class="bg-[#110833] border border-[rgba(124,58,237,0.3)] text-[#A78BFA] text-[11px] font-medium px-3 py-1" style="border-radius:9999px;">Infogérance</span>
+      <span class="text-[#9B99AA] text-xs">22 déc. 2026 · 4 min · Par <a href="https://re.linkedin.com/in/thomascassen" target="_blank" rel="noopener noreferrer" class="text-[#A78BFA] hover:underline">Thomas Cassen</a>, DSI externalisé</span>
+    </div>
+    <h1 class="font-syne font-extrabold text-[#F1F0F7] leading-tight mb-4" style="font-size:clamp(28px,4vw,46px);">Conseil infogérance PME : comment cadrer son contrat avant de signer</h1>
+    <p class="text-[#9B99AA] text-base leading-relaxed">Avant de signer, cadrez périmètre, niveaux de service, durée et sortie de contrat. Nos conseils d'infogérance pour PME, concrets et sans jargon.</p>
+  </div>
+  <div class="prose-gigarun">
+<div class="bg-[#0D0028] border border-[rgba(124,58,237,0.25)] rounded-xl p-5 mb-8"><p class="text-[rgba(241,240,247,0.92)] text-base leading-relaxed"><strong>Quels conseils suivre avant de confier l'infogérance de sa PME ?</strong> Décrivez d'abord ce que vous voulez garantir (disponibilité, sauvegardes, support), puis comparez les offres sur leur périmètre, pas sur le prix mensuel. Gardez la main sur vos accès, vos licences et vos données, et commencez par un engagement court pour juger le prestataire à l'usage.</p></div>
+
+<p>Mon premier conseil : ne partez pas à la recherche d'un prestataire avant d'avoir écrit ce que vous attendez de lui. Une infogérance réussie se joue en grande partie avant la signature. Cet article complète la présentation du service sur la page <a href="/infogerance/">infogérance</a> : il porte sur la manière de cadrer votre demande, pas sur le détail de notre offre.</p>
+
+<h2>Par où commencer quand on cherche une infogérance pour sa PME ?</h2>
+<p>Par un inventaire. Postes, serveurs, applications métier, messagerie, sauvegardes, accès distants : qui administre quoi, et où se trouvent les mots de passe d'administration ? Un tableur suffit. Si vous n'arrivez pas à le remplir, c'est déjà une information : un audit préalable sera plus utile qu'un devis d'infogérance.</p>
+<p>Ensuite, posez-vous une seule question : que se passe-t-il pour votre activité si l'informatique s'arrête une demi-journée ? Facturation bloquée, caisse hors service, production à l'arrêt. La réponse fixe le niveau de service dont vous avez besoin. Inutile de payer une astreinte étendue si vous pouvez absorber quelques heures d'interruption. Et inutile de s'en passer si chaque heure vous coûte cher.</p>
+
+<h2>Que doit couvrir un contrat d'infogérance ?</h2>
+<p>Vérifiez que chacun de ces points est écrit noir sur blanc :</p>
+<ul>
+<li><strong>Supervision et mises à jour :</strong> qui surveille, avec quels seuils d'alerte, et qui applique les correctifs sur les postes et les serveurs. La <a href="/blog/supervision-preventive-stabilite-informatique/">supervision préventive</a> évite beaucoup d'appels au support.</li>
+<li><strong>Support utilisateurs :</strong> horaires, canaux, et ce que le premier niveau règle seul. Le détail est dans notre article sur le <a href="/blog/support-niveau-1-a-quoi-sert-il-et-que-doit-il-regler-seul/">support de niveau 1</a>.</li>
+<li><strong>Sauvegardes :</strong> périmètre, fréquence, et surtout restauration testée. Une sauvegarde qui n'a jamais été restaurée reste une hypothèse. Fixez vos objectifs de reprise, voir <a href="/blog/rto-et-rpo-comprendre-les-piliers-de-la-reprise-apres-sinistre/">RTO et RPO</a>.</li>
+<li><strong>Sécurité de base :</strong> protection des postes, de la messagerie, gestion des accès.</li>
+<li><strong>Reporting :</strong> un compte rendu régulier, lisible par un dirigeant, qui dit ce qui a été fait et ce qui reste ouvert.</li>
+</ul>
+
+<h2>Que faut-il garder sous votre contrôle ?</h2>
+<p>Plus que ce que l'on croit. Les comptes administrateur principaux de vos services, vos noms de domaine, vos licences et vos contrats d'abonnement doivent être à votre nom, pas à celui du prestataire. La documentation du parc (schéma réseau, inventaire, procédures) doit vous être remise et tenue à jour.</p>
+<p>Le test est simple. Si vous changez de prestataire dans un an, pouvez-vous repartir en quelques jours, sans négocier l'accès à vos propres données ? Posez la question avant de signer. Un prestataire sérieux répond sans hésiter, et prévoit la réversibilité dans le contrat.</p>
+
+<h2>Comment comparer deux offres d'infogérance ?</h2>
+<p>Comparez les périmètres, pas les prix mensuels. Un tarif par poste attractif peut cacher un contrat étroit, où tout ce qui sort du cadre est facturé en plus.</p>
+<p>Demandez à chaque candidat :</p>
+<ul>
+<li>ce qui est exclu du forfait (déplacements, projets, interventions urgentes) ;</li>
+<li>la différence entre délai de prise en charge et délai de résolution, car beaucoup d'offres ne s'engagent que sur le premier ;</li>
+<li>les horaires réels de disponibilité, jours fériés compris ;</li>
+<li>qui vous répondra : un technicien qui connaît votre parc, ou une file anonyme ;</li>
+<li>comment les incidents de sécurité sont gérés, et par qui.</li>
+</ul>
+<p>Notre article sur <a href="/blog/comment-choisir-prestataire-informatique/">le choix d'un prestataire informatique</a> développe les critères de sélection. Retenez surtout ceci : le moins cher sur le papier devient souvent le plus coûteux au premier incident hors forfait.</p>
+
+<h2>Quelle durée d'engagement accepter ?</h2>
+<p>Je conseille de commencer par la durée minimale proposée. Douze mois suffisent pour juger un prestataire à l'usage : réactivité, qualité des comptes rendus, capacité à anticiper plutôt qu'à réparer. Un engagement long a du sens quand la relation est installée, car il ouvre en général droit à une remise. Mais s'engager sur trois ans avec un prestataire que vous ne connaissez pas encore est un pari inutile.</p>
+<p>Regardez aussi le préavis. Un préavis court est un signe de confiance du prestataire dans sa propre qualité de service.</p>
+
+<h2>Que fait GiGaRuN sur ce sujet ?</h2>
+<p>Chez GiGaRuN, la durée minimale d'un contrat d'infogérance est de 12 mois, avec un préavis d'un mois. Un engagement de 36 mois ouvre droit à une remise dégressive jusqu'à -10 %, avec un préavis de trois mois.</p>
+<p>Le niveau Platine inclut le RSSI externalisé, dès 40 € HT par poste et par mois. L'XDR + SIEM (postes, serveurs, NAS) s'ajoute à 6,60 € HT par nœud et par mois, et un SOC 24 h/24 est disponible en option.</p>
+<p>Pour cadrer votre besoin, nous proposons un pré-diagnostic gratuit de 20 minutes, sans engagement. Si un audit est nécessaire, il est réalisé sur devis : comptez 1 à 3 jours pour une PME de 10 à 50 postes, avec un rapport remis sous une semaine. Le détail des niveaux figure sur la page <a href="/infogerance-contrats/">contrats d'infogérance</a>.</p>
+  </div>
+  <div class="mt-10 pt-6 border-t border-[rgba(124,58,237,0.15)]">
+    <p class="text-[#9B99AA] text-sm mb-2 font-medium">Services associés</p>
+    <p class="text-sm leading-relaxed"><a href="/infogerance/" class="text-[#A78BFA] hover:underline">Infogérance informatique</a> · <a href="/infogerance-contrats/" class="text-[#A78BFA] hover:underline">Contrats d'infogérance</a> · <a href="/support-infogerance/" class="text-[#A78BFA] hover:underline">Support et infogérance</a> · <a href="/audit/" class="text-[#A78BFA] hover:underline">Audit informatique</a> · <a href="/contact/" class="text-[#A78BFA] hover:underline">Nous contacter</a></p>
+  </div>
+  <div class="mt-12 bg-[#0D0028] border border-[rgba(124,58,237,0.2)] rounded-xl p-6">
+    <h3 class="text-white font-semibold mb-2">Cadrez votre infogérance avant de signer</h3>
+    <p class="text-[#9B99AA] text-sm mb-4">Réservez un pré-diagnostic gratuit de 20 minutes pour clarifier votre périmètre et vos priorités, sans engagement.</p>
+    <ArticleCtaActions slug="conseil-infogerance-pme-comment-cadrer-son-contrat-avant-de-signer" variant="cyber" />
+  </div>
+</div></article>
+<script type="application/ld+json" is:inline>{"@context": "https://schema.org", "@type": "Article", "headline": "Conseil infogérance PME : comment cadrer son contrat avant de signer", "image": "https://gigarun.re/images/og-default.png", "datePublished": "2026-12-22", "dateModified": "2026-12-22", "author": {"@type": "Organization", "name": "Gigarun", "url": "https://gigarun.re"}, "publisher": {"@type": "Organization", "name": "Gigarun", "url": "https://gigarun.re"}, "mainEntityOfPage": "https://gigarun.re/blog/conseil-infogerance-pme-comment-cadrer-son-contrat-avant-de-signer/"}</script>
+</Layout>
+<style>
+.prose-gigarun h2{font-family:'Syne',sans-serif;font-weight:700;color:#F1F0F7;font-size:1.25rem;margin-top:2rem;margin-bottom:.75rem}
+.prose-gigarun h3{font-family:'Syne',sans-serif;font-weight:600;color:#F1F0F7;font-size:1rem;margin-top:1.5rem;margin-bottom:.5rem}
+.prose-gigarun p{color:#9B99AA;font-size:.875rem;line-height:1.75;margin-bottom:1rem}
+.prose-gigarun ul{color:#9B99AA;font-size:.875rem;padding-left:1.5rem;margin-bottom:1rem;list-style:disc}
+.prose-gigarun ol{color:#9B99AA;font-size:.875rem;padding-left:1.5rem;margin-bottom:1rem;list-style:decimal}
+.prose-gigarun li{margin-bottom:.375rem;line-height:1.6}
+.prose-gigarun strong{color:#F1F0F7}
+.prose-gigarun a{color:#A78BFA;text-decoration:underline}
+.prose-gigarun table{width:100%;border-collapse:collapse;margin-bottom:1rem;font-size:.8rem}
+.prose-gigarun th{background:#110833;color:#F1F0F7;padding:.5rem;text-align:left;border:1px solid rgba(124,58,237,0.2)}
+.prose-gigarun td{color:#9B99AA;padding:.5rem;border:1px solid rgba(124,58,237,0.1)}
+</style>

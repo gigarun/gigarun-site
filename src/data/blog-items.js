@@ -1,5 +1,13 @@
 export const ALL_ITEMS = [
  {
+  "href": "/blog/conseil-infogerance-pme-comment-cadrer-son-contrat-avant-de-signer/",
+  "cat": "Infogérance",
+  "date": "22 déc. 2026",
+  "titre": "Conseil infogérance PME : comment cadrer son contrat avant de signer",
+  "desc": "Avant de signer, cadrez périmètre, niveaux de service, durée et sortie de contrat. Nos conseils d'infogérance pour PME, concrets et sans jargon.",
+  "type": "article"
+ },
+ {
   "href": "/blog/location-de-parc-informatique-a-la-reunion-ce-qu-il-faut-savoir-avant/",
   "cat": "Location matériel",
   "date": "20 nov. 2026",
