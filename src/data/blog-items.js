@@ -43,8 +43,8 @@ export const ALL_ITEMS = [
   "href": "/blog/reseau-vdi-a-saint-paul-ce-qu-il-faut-prevoir-avant-de-virtualiser-vos/",
   "cat": "Infrastructure",
   "date": "3 nov. 2026",
-  "titre": "Réseau VDI à Saint-Paul : ce qu'il faut prévoir avant de virtualiser vos postes",
-  "desc": "Dimensionnez le réseau d'un bureau virtuel (VDI) à Saint-Paul : débit, latence, secours, Wi-Fi. Vérifiez ces points avant de migrer.",
+  "titre": "VDI : le réseau à prévoir avant de virtualiser vos postes de travail",
+  "desc": "Priorisez la latence, la stabilité et un second accès Internet pour un bureau virtuel. Vérifiez ces points réseau avant de migrer vos postes.",
   "type": "article"
  },
  {
