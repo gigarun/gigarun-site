@@ -236,7 +236,7 @@ export const ALL_ITEMS = [
   "cat": "Cybersécurité",
   "date": "30 juil. 2025",
   "titre": "Cybersécurité managée : détection et réponse aux incidents",
-  "desc": "Cybersécurité managée : Renforcez la sécurité de votre entreprise avec Gigarun : EDR SentinelOne, SIEM Wazuh, défense réseau CrowdSec et surveillance 24/7",
+  "desc": "Protégez vos postes, serveurs et réseaux avec notre service managé de cybersécurité : surveillance 24/7, détection et réponse aux incidents.",
   "type": "article"
  },
  {
