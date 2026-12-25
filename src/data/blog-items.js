@@ -1,5 +1,13 @@
 export const ALL_ITEMS = [
  {
+  "href": "/blog/comment-savoir-si-une-entreprise-est-fiable/",
+  "cat": "Sécurité",
+  "date": "25 déc. 2026",
+  "titre": "Comment savoir si une entreprise est fiable ?",
+  "desc": "Vérifiez l'identité, la santé financière et le courriel d'une entreprise avant de signer ou de payer. Voici les contrôles à faire, dans l'ordre.",
+  "type": "article"
+ },
+ {
   "href": "/blog/conseil-infogerance-pme-comment-cadrer-son-contrat-avant-de-signer/",
   "cat": "Infogérance",
   "date": "22 déc. 2026",
