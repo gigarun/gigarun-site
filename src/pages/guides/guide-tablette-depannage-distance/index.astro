@@ -1,0 +1,37 @@
+---
+import Layout from '../../../layouts/Layout.astro';
+---
+<Layout title="Tablette de chantier : autoriser le dépannage à distance" description="Les gestes à faire sur votre tablette pour que GiGaRuN puisse voir l'écran et vous dépanner.">
+<div class="guide-hero-dark" style="background:#07001C;padding:8rem 1.5rem 2rem;text-align:center;">
+  <h1 class="font-syne font-extrabold text-[#F1F0F7] leading-tight" style="font-size:clamp(24px,3.5vw,40px);">Tablette de chantier : autoriser le dépannage à distance</h1>
+  <p class="text-[#9B99AA] text-sm mt-2">Les gestes à faire sur votre tablette pour que GiGaRuN puisse voir l'écran et vous dépanner.</p>
+</div>
+<div style="background:#fff;color:#222;">
+<div class="aide">
+<section><h2>La vidéo (1 minute)</h2>
+<video controls playsinline preload="metadata" style="width:100%;height:auto"><source src="/images/guides/tablette/tablette-depannage.mp4" type="video/mp4"><track kind="subtitles" srclang="fr" label="Français" src="/images/guides/tablette/tablette-depannage.fr.vtt"></video></section>
+<section><h2>Pas à pas</h2>
+<figure><figcaption><b>1. Ouvrir RustDesk</b><br>Pour que GiGaRuN puisse vous dépanner, ouvrez l'application RustDesk.</figcaption><img src="/images/guides/tablette/etape-1.webp" width="480" height="804" loading="lazy" alt="Étape 1 : Ouvrir RustDesk"></figure>
+<figure><figcaption><b>2. Partage d'écran</b><br>En bas de l'écran, touchez « Partage d'écran ».</figcaption><img src="/images/guides/tablette/etape-2.webp" width="480" height="804" loading="lazy" alt="Étape 2 : Partage d'écran"></figure>
+<figure><figcaption><b>3. Démarrer le service</b><br>Touchez « Démarrer le service ».</figcaption><img src="/images/guides/tablette/etape-3.webp" width="480" height="804" loading="lazy" alt="Étape 3 : Démarrer le service"></figure>
+<figure><figcaption><b>4. Valider</b><br>Un avertissement s'affiche. Touchez « Valider ».</figcaption><img src="/images/guides/tablette/etape-4.webp" width="480" height="804" loading="lazy" alt="Étape 4 : Valider"></figure>
+<figure><figcaption><b>5. Partager l'écran</b><br>Android demande votre accord. Vérifiez que « Partager tout l'écran » est choisi, puis touchez « Partager l'écran ».</figcaption><img src="/images/guides/tablette/etape-5.webp" width="480" height="804" loading="lazy" alt="Étape 5 : Partager l'écran"></figure>
+<figure><figcaption><b>6. Vérifier</b><br>Le service est démarré. Vérifiez que « Capture de l'écran » et « Contrôle de la saisie » sont activés.</figcaption><img src="/images/guides/tablette/etape-6.webp" width="480" height="804" loading="lazy" alt="Étape 6 : Vérifier"></figure>
+<figure><figcaption><b>7. Batterie : non restreinte</b><br>À régler une seule fois : dans Paramètres, Applications, RustDesk, Batterie, choisissez « Non restreinte ».</figcaption><img src="/images/guides/tablette/etape-7.webp" width="480" height="804" loading="lazy" alt="Étape 7 : Batterie : non restreinte"></figure>
+<figure><figcaption><b>8. Mise en veille : 10 minutes</b><br>Ensuite, dans Paramètres, Écran, Mise en veille de l'écran, choisissez « 10 minutes ».</figcaption><img src="/images/guides/tablette/etape-8.webp" width="480" height="804" loading="lazy" alt="Étape 8 : Mise en veille : 10 minutes"></figure>
+<figure><figcaption><b>9. Si la connexion coupe</b><br>Le partage s'arrête quand la tablette se verrouille. Déverrouillez-la, puis touchez à nouveau « Démarrer le service ». Une question ? Appelez GiGaRuN au 0692 31 11 91.</figcaption><img src="/images/guides/tablette/etape-9.webp" width="480" height="804" loading="lazy" alt="Étape 9 : Si la connexion coupe"></figure>
+</section>
+<section><h2>À savoir</h2>
+<p>La connexion coupe quand la tablette se verrouille : c'est le fonctionnement d'Android, pas une panne.</p>
+<p>Le technicien voit l'écran mais ne peut pas cliquer ? Activez <b>Contrôle de la saisie</b> (étape 6).</p>
+<p>Dépannage terminé : vous pouvez toucher <b>Arrêter le service</b>.</p>
+<p>Une question ? Appelez GiGaRuN au <a href="tel:+262692311191">0692 31 11 91</a>.</p></section>
+</div>
+</div>
+<style is:global>
+.aide{max-width:720px;margin:0 auto;padding:24px 20px;font-size:1.15rem;line-height:1.65}
+.aide h2{font-size:1.3rem;margin:28px 0 10px}.aide ol{list-style:decimal;padding-left:1.4em}.aide ul{list-style:disc;padding-left:1.4em}
+.aide li{margin:8px 0}.aide figure{margin:28px 0}.aide figure img{display:block;width:100%;max-width:380px;height:auto;margin:10px auto 0;border:1px solid #ddd;border-radius:12px}.aide p{margin:8px 0}.aide a{text-decoration:underline}
+.aide h2{color:#14093a;font-weight:700}
+</style>
+</Layout>

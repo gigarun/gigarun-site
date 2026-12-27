@@ -17,4 +17,5 @@ export const NOINDEX_PATHS = new Set([
   '/guides/guide-virtualhosts-virtualmin-dolibarr/',
   '/guides/guide-backup-restic-dolibarr/',
   '/guides/guide-rustdesk-service/',
+  '/guides/guide-tablette-depannage-distance/',
 ]);

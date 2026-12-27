@@ -3,6 +3,9 @@
 Historique des évolutions du site gigarun.re. Format libre, une entrée par changement notable
 (pas les correctifs de typo ou de style mineurs).
 
+## [Non publié] — 2026-12-27
+- Guide opérateur `/guides/guide-tablette-depannage-distance/` (noindex, accessible par lien) : dépannage à distance d une tablette.
+
 ## [Non publié] — 2026-09-26
 - **CSP : retrait de `merchant-center-analytics.goog`** du `connect-src`. La destination Merchant Center a été retirée de la balise Google de gigarun.re (le compte Merchant Center est celui de `shop.gigarun.eu`), le domaine n'est donc plus contacté par ce site. Testé avec la vraie GTM après « Accepter » : zéro violation.
 - **`security.txt`** : ajout du champ `Policy:` vers la politique de divulgation responsable (`/politique-de-divulgation-responsable/`), pour que les chercheurs en sécurité trouvent les règles de signalement depuis le fichier.
