@@ -1,5 +1,13 @@
 export const ALL_ITEMS = [
  {
+  "href": "/blog/specialiste-systeme-de-telephonie-a-saint-pierre-ce-qu-il-faut-exiger/",
+  "cat": "Téléphonie",
+  "date": "29 déc. 2026",
+  "titre": "Spécialiste système de téléphonie à Saint-Pierre : ce qu'il faut exiger",
+  "desc": "Découvrez quoi exiger d'un spécialiste de téléphonie d'entreprise à Saint-Pierre : réseau, sécurité, contrat et suivi après l'installation.",
+  "type": "article"
+ },
+ {
   "href": "/blog/comment-savoir-si-une-entreprise-est-fiable/",
   "cat": "Sécurité",
   "date": "25 déc. 2026",
