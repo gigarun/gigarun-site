@@ -1,5 +1,13 @@
 export const ALL_ITEMS = [
  {
+  "href": "/blog/serveur-hpe-a-la-reunion-ce-qu-il-faut-verifier-avant-de-commander/",
+  "cat": "Infrastructure",
+  "date": "1 janv. 2027",
+  "titre": "Serveur HPE à La Réunion : ce qu'il faut vérifier avant de commander",
+  "desc": "Acheter un serveur HPE à La Réunion : support sur site, pièces, sauvegarde et alternative en location. Comparez avant de commander.",
+  "type": "article"
+ },
+ {
   "href": "/blog/specialiste-systeme-de-telephonie-a-saint-pierre-ce-qu-il-faut-exiger/",
   "cat": "Téléphonie",
   "date": "29 déc. 2026",
